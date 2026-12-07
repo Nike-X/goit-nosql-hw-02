@@ -12,7 +12,7 @@
    PINECONE_API_KEY=your-api-key-here
    ```
 
-4. Створіть віртуальне оточення Python (Python 3.11 або новіший):
+4. Створіть віртуальне оточення Python (Python 3.13.13 або новіший):
 
    ```powershell
    python.exe -m venv .venv
